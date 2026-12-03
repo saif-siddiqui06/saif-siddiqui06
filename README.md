@@ -62,7 +62,7 @@ I build Generative AI, RAG and machine-learning systems, plus the data pipelines
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Saif-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-saif-4ba114201)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?logo=vercel&logoColor=white)](https://portfolio-saifs-projects-611b3174.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?logo=vercel&logoColor=white)](https://mohammad-saif06.online)
 [![Email](https://img.shields.io/badge/Email-ms22002200%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ms22002200@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2ea44f?logo=readthedocs&logoColor=white)](https://portfolio-saifs-projects-611b3174.vercel.app/resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2ea44f?logo=readthedocs&logoColor=white)](https://mohammad-saif06.online/resume.pdf)
 [![GitHub](https://img.shields.io/badge/GitHub-saif--siddiqui06-181717?logo=github)](https://github.com/saif-siddiqui06)
